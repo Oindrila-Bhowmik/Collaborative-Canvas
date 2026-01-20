@@ -21,10 +21,3 @@ This is a simple real-time collaborative drawing application built using HTML Ca
 
 3. Open client/index.html in multiple browser tabs
 
-## Limitations
-- No undo/redo
-- No persistence
-- No authentication
-
-## Time Spent
-Approximately 6–8 hours
