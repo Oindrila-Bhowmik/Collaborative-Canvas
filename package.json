@@ -1,0 +1,12 @@
+{
+  "name": "collaborative-canvas",
+  "version": "1.0.0",
+  "description": "Simple real-time collaborative drawing canvas",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
